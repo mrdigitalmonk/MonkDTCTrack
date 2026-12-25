@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#10b981"/><stop offset="1" stop-color="#ec4899"/><animate attributeName="x1" values="-.4;.4;-.4" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
+<rect width="1200" height="150" rx="24" fill="#041226"/><rect x="4" y="4" width="1192" height="142" rx="21" fill="none" stroke="url(#g)" stroke-width="3"/>
+<g font-family="Verdana,Arial,sans-serif" font-size="27" font-weight="800" fill="#ffffff" text-anchor="middle">
+<text x="600" y="66">🛰️ Satellite Map  •  🚌 Live Buses  •  📍 Nearby Stands</text>
+<text x="600" y="112">🧭 Route Planning  •  ⚡ Lite Mode  •  🔎 Explore Map</text></g>
+</svg>

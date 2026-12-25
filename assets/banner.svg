@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#041226"/><stop offset=".55" stop-color="#07304a"/><stop offset="1" stop-color="#0b3d2e"/>
+<animate attributeName="x1" values="0;0.25;0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#f472b6"/>
+<animate attributeName="x1" values="-0.5;0.5;-0.5" dur="5s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="0.5;1.5;0.5" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<g stroke="#22d3ee" stroke-opacity=".18"><path d="M0 260 C300 180 500 300 800 210 S1150 140 1200 170" fill="none" stroke-width="3"/></g>
+<path d="M60 270 C320 190 520 300 820 205 S1120 130 1160 155" fill="none" stroke="#f472b6" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round">
+<animate attributeName="stroke-dashoffset" values="260;0" dur="4s" repeatCount="indefinite"/></path>
+<g font-family="Verdana,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="118" font-size="72" font-weight="900" fill="url(#tx)" letter-spacing="3">MONK DTC TRACK</text>
+<text x="600" y="172" font-size="30" font-weight="700" fill="#ffffff">Your City. Your Bus. Your Journey.</text>
+<text x="600" y="222" font-size="22" fill="#a5f3fc">Live DTC Bus Tracking for Delhi</text>
+</g>
+<g><rect x="520" y="248" width="160" height="46" rx="23" fill="#052e22" stroke="#34d399" stroke-width="2"/>
+<circle cx="552" cy="271" r="8" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="612" y="280" font-family="Verdana,Arial,sans-serif" font-size="22" font-weight="900" fill="#ffffff" text-anchor="middle">LIVE</text></g>
+<g font-size="44"><text x="90" y="110">🚌<animateTransform attributeName="transform" type="translate" values="0 0;24 0;0 0" dur="3s" repeatCount="indefinite"/></text>
+<text x="1050" y="105">🛰️<animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="3.4s" repeatCount="indefinite"/></text></g>
+</svg>
