@@ -75,7 +75,6 @@ Use MONK DTC TRACK in your browser too:
 
 ### Rɪᴛɪᴋ Kᴜᴍᴀʀ
 
-- 📍 From Delhi, currently operating from Noida
 - 💻 Part-time developer and freelancer, with a full-time 9-5 job
 - 🛠️ Android development, web building, AI automation, Python, and exploring new technology
 - 🧑‍💻 Digital Monk — learning, exploring and building
