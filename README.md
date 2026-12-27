@@ -12,9 +12,9 @@
 
 [![Download App](assets/download.svg)](https://github.com/mrdigitalmonk/MonkDTCTrack/releases)
 
-[![Website](https://img.shields.io/badge/🌐_Website-Live-0ea5e9?style=for-the-badge)](https://monk-dtc-track.vercel.app)
-[![Portfolio](https://img.shields.io/badge/🧑‍💻_Digital_Monk-Portfolio-10b981?style=for-the-badge)](https://digital-monk-six.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-mrdigitalmonk-181717?style=for-the-badge&logo=github)](https://github.com/mrdigitalmonk)
+[![Website](assets/badges/website-live.svg)](https://monk-dtc-track.vercel.app)
+[![Portfolio](assets/badges/digital-monk-portfolio.svg)](https://digital-monk-six.vercel.app)
+[![GitHub](assets/badges/github-mrdigitalmonk.svg)](https://github.com/mrdigitalmonk)
 
 <img src="assets/features.svg" alt="Features" width="100%"/>
 
